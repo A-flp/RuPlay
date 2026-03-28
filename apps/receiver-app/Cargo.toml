@@ -1,0 +1,19 @@
+[package]
+name = "receiver-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+egui = { workspace = true }
+eframe = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+wgpu = { workspace = true }
+discovery = { path = "../../crates/discovery" }
+rtsp-server = { path = "../../crates/rtsp-server" }
+renderer = { path = "../../crates/renderer" }
+session = { path = "../../crates/session" }
+stream = { path = "../../crates/stream" }
+video-decoder = { path = "../../crates/video-decoder" }

@@ -1,0 +1,12 @@
+[package]
+name = "airplay-protocol"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = { workspace = true }
+tracing = { workspace = true }
+plist = { workspace = true }
+serde = { workspace = true }
+base64 = { workspace = true }
+crypto = { path = "../crypto" }

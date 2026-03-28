@@ -1,0 +1,12 @@
+[package]
+name = "rtsp-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+byteorder = { workspace = true }
+airplay-protocol = { path = "../airplay-protocol" }
+session = { path = "../session" }

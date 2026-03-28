@@ -1,0 +1,13 @@
+[package]
+name = "crypto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aes = { workspace = true }
+cbc = { workspace = true }
+rsa = { workspace = true }
+sha1 = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+base64 = { workspace = true }

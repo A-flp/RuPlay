@@ -1,0 +1,9 @@
+[package]
+name = "video-decoder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = { workspace = true }
+tracing = { workspace = true }
+ffmpeg-next = { workspace = true }
